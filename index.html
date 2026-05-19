@@ -1,0 +1,742 @@
+<!doctype html>
+<html lang='ru'>
+<head>
+  <meta charset='utf-8'/>
+  <meta name='viewport' content='width=device-width,initial-scale=1'/>
+  <title>РўРµСЃС‚РёСЂРѕРІР°РЅРёРµ Р»РёРїСЃРёРЅРєР° СЃ РїРѕРјРѕС‰СЊСЋ РјРѕРґРµР»Рё 1.2 РІ РєРѕРЅС„РёРі UI</title>
+  <style>:root{
+  --bg:#0b1020;
+  --panel:#131b33;
+  --panel-2:#1b2645;
+  --text:#e7eefc;
+  --muted:#9fb2d8;
+  --accent:#4fc3f7;
+  --border:#2b3b66;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:Segoe UI,Arial,sans-serif;
+  background:radial-gradient(1200px 700px at 20% -10%, #1a2d57 0%, var(--bg) 55%);
+  color:var(--text);
+}
+.wrap{max-width:1280px;margin:0 auto;padding:24px}
+h1{margin:0 0 10px;font-size:28px;line-height:1.2}
+.sub{color:var(--muted);margin-bottom:20px}
+.section-title{
+  margin:26px 0 12px;
+  font-size:18px;
+  color:#d8e7ff;
+  border-left:4px solid var(--accent);
+  padding-left:10px;
+}
+.card{
+  background:linear-gradient(180deg,var(--panel),var(--panel-2));
+  border:1px solid var(--border);
+  border-radius:14px;
+  padding:14px;
+  margin-bottom:14px;
+}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(380px,1fr));gap:14px}
+video{width:100%;border-radius:10px;background:#000}
+.meta{margin-top:10px;font-size:13px;color:var(--muted);line-height:1.5}
+.badge{
+  display:inline-block;
+  font-size:12px;
+  padding:4px 8px;
+  border-radius:999px;
+  background:#0f3a57;
+  color:#bfe9ff;
+  border:1px solid #1f5d85;
+  margin-right:6px;
+  margin-bottom:6px;
+}
+.top-note{
+  border:1px dashed #3a5d9c;
+  border-radius:12px;
+  padding:12px;
+  color:#c8daf9;
+  margin-bottom:12px;
+}
+.path{
+  color:#9bc0ff;
+  word-break:break-all;
+  font-size:12px;
+}
+.divider{
+  margin:20px 0;
+  border:none;
+  height:1px;
+  background:linear-gradient(90deg, transparent, #365086, transparent);
+}</style>
+</head>
+<body>
+  <div class='wrap'>
+    <h1>РўРµСЃС‚РёСЂРѕРІР°РЅРёРµ Р»РёРїСЃРёРЅРєР° СЃ РїРѕРјРѕС‰СЊСЋ РјРѕРґРµР»Рё 1.2 РІ РєРѕРЅС„РёРі UI</h1>
+    <div class='sub'>РћР±РЅРѕРІР»РµРЅРѕ: 2026-05-19 09:29:05 В· РЎРІРµСЂС…Сѓ РїРѕСЃР»РµРґРЅРёРµ РїСЂРѕРіРѕРЅС‹, РЅРёР¶Рµ РїРѕР»РЅР°СЏ РёСЃС‚РѕСЂРёСЏ/Р°СЂС…РёРІ.</div>
+    <div class='top-note'>
+      РќР°РІРµСЂС…Сѓ РІСЃРµРіРґР° СЃР°РјС‹Рµ СЃРІРµР¶РёРµ СЂРµР·СѓР»СЊС‚Р°С‚С‹. Р›СѓС‡С€РёР№ РІР°СЂРёР°РЅС‚ РїРѕР·Р¶Рµ Р·Р°РєСЂРµРїРёРј РѕС‚РґРµР»СЊРЅРѕ, РїРѕСЃР»Рµ СЂСѓС‡РЅРѕР№ РѕС†РµРЅРєРё.
+    </div>
+
+    <h2 class='section-title'>РџРѕСЃР»РµРґРЅРёРµ СЂРµР·СѓР»СЊС‚Р°С‚С‹</h2>
+    <section class='grid'>
+      <article class='card'>
+  <div>
+    <span class='badge'>session: 20260519_085746_AH_grok_ru_long_stable_motion2_cmp</span>
+    <span class='badge'>profile: AH_grok_ru_long_stable_motion2_cmp</span>
+    <span class='badge'>352x640</span>
+    <span class='badge'>9,56 sec</span>
+  </div>
+  <video controls preload='metadata' src='runs/20260519_085746_AH_grok_ru_long_stable_motion2_cmp/20260519_085746_AH_grok_ru_long_stable_motion2_cmp.mp4'></video>
+  <div class='meta'>
+    <div>Updated: 2026-05-19 09:28:34</div>
+    <div>Steps: 4, CFG: 0.9, AudioScale: 0.74, AudioCfgScale: 0.7, Frames: 239, Size: 1,4 MB</div>
+    <div>Model: WanVideo\wan2.1_i2v_480p_14B_fp8_e4m3fn.safetensors</div>
+    <div>InfiniteTalk: WanVideo\InfiniteTalk\Wan2_1-InfiniteTalk-Multi_fp8_e4m3fn_scaled_KJ.safetensors</div>
+    <div>LoRA: WanVideo\Lightx2v\lightx2v_I2V_14B_480p_cfg_step_distill_rank64_bf16.safetensors | VAE: wanvideo\Wan2_1_VAE_bf16.safetensors | Wav2Vec: TencentGameMate/chinese-wav2vec2-base | smooth_transients: True</div>
+    <div class='path'>Video: runs/20260519_085746_AH_grok_ru_long_stable_motion2_cmp/20260519_085746_AH_grok_ru_long_stable_motion2_cmp.mp4</div>
+    <div class='path'>Workflow: runs/</div>
+  </div>
+</article>
+<article class='card'>
+  <div>
+    <span class='badge'>session: 20260519_082551_AG_grok_ru_long_stable_motion3</span>
+    <span class='badge'>profile: AG_grok_ru_long_stable_motion3</span>
+    <span class='badge'>352x640</span>
+    <span class='badge'>9,48 sec</span>
+  </div>
+  <video controls preload='metadata' src='runs/20260519_082551_AG_grok_ru_long_stable_motion3/20260519_082551_AG_grok_ru_long_stable_motion3.mp4'></video>
+  <div class='meta'>
+    <div>Updated: 2026-05-19 08:56:25</div>
+    <div>Steps: 4, CFG: 0.9, AudioScale: 0.74, AudioCfgScale: 0.7, Frames: 237, Size: 1,6 MB</div>
+    <div>Model: WanVideo\wan2.1_i2v_480p_14B_fp8_e4m3fn.safetensors</div>
+    <div>InfiniteTalk: WanVideo\InfiniteTalk\Wan2_1-InfiniteTalk-Multi_fp8_e4m3fn_scaled_KJ.safetensors</div>
+    <div>LoRA: WanVideo\Lightx2v\lightx2v_I2V_14B_480p_cfg_step_distill_rank64_bf16.safetensors | VAE: wanvideo\Wan2_1_VAE_bf16.safetensors | Wav2Vec: TencentGameMate/chinese-wav2vec2-base | smooth_transients: True</div>
+    <div class='path'>Video: runs/20260519_082551_AG_grok_ru_long_stable_motion3/20260519_082551_AG_grok_ru_long_stable_motion3.mp4</div>
+    <div class='path'>Workflow: runs/</div>
+  </div>
+</article>
+<article class='card'>
+  <div>
+    <span class='badge'>session: 20260519_075325_AF_grok_ru_long_stable_soft</span>
+    <span class='badge'>profile: AF_grok_ru_long_stable_soft</span>
+    <span class='badge'>352x640</span>
+    <span class='badge'>9,56 sec</span>
+  </div>
+  <video controls preload='metadata' src='runs/20260519_075325_AF_grok_ru_long_stable_soft/20260519_075325_AF_grok_ru_long_stable_soft.mp4'></video>
+  <div class='meta'>
+    <div>Updated: 2026-05-19 08:24:13</div>
+    <div>Steps: 4, CFG: 0.9, AudioScale: 0.74, AudioCfgScale: 0.7, Frames: 239, Size: 1,5 MB</div>
+    <div>Model: WanVideo\wan2.1_i2v_480p_14B_fp8_e4m3fn.safetensors</div>
+    <div>InfiniteTalk: WanVideo\InfiniteTalk\Wan2_1-InfiniteTalk-Multi_fp8_e4m3fn_scaled_KJ.safetensors</div>
+    <div>LoRA: WanVideo\Lightx2v\lightx2v_I2V_14B_480p_cfg_step_distill_rank64_bf16.safetensors | VAE: wanvideo\Wan2_1_VAE_bf16.safetensors | Wav2Vec: TencentGameMate/chinese-wav2vec2-base | smooth_transients: True</div>
+    <div class='path'>Video: runs/20260519_075325_AF_grok_ru_long_stable_soft/20260519_075325_AF_grok_ru_long_stable_soft.mp4</div>
+    <div class='path'>Workflow: runs/</div>
+  </div>
+</article>
+<article class='card'>
+  <div>
+    <span class='badge'>session: 20260519_072937_AE2_grok_ru_headstable_longclip</span>
+    <span class='badge'>profile: AE2_grok_ru_headstable_longclip</span>
+    <span class='badge'>352x640</span>
+    <span class='badge'>6,72 sec</span>
+  </div>
+  <video controls preload='metadata' src='runs/20260519_072937_AE2_grok_ru_headstable_longclip/20260519_072937_AE2_grok_ru_headstable_longclip.mp4'></video>
+  <div class='meta'>
+    <div>Updated: 2026-05-19 07:51:46</div>
+    <div>Steps: 4, CFG: 0.9, AudioScale: 0.76, AudioCfgScale: 0.72, Frames: 168, Size: 1,0 MB</div>
+    <div>Model: WanVideo\wan2.1_i2v_480p_14B_fp8_e4m3fn.safetensors</div>
+    <div>InfiniteTalk: WanVideo\InfiniteTalk\Wan2_1-InfiniteTalk-Multi_fp8_e4m3fn_scaled_KJ.safetensors</div>
+    <div>LoRA: WanVideo\Lightx2v\lightx2v_I2V_14B_480p_cfg_step_distill_rank64_bf16.safetensors | VAE: wanvideo\Wan2_1_VAE_bf16.safetensors | Wav2Vec: TencentGameMate/chinese-wav2vec2-base | smooth_transients: True</div>
+    <div class='path'>Video: runs/20260519_072937_AE2_grok_ru_headstable_longclip/20260519_072937_AE2_grok_ru_headstable_longclip.mp4</div>
+    <div class='path'>Workflow: runs/</div>
+  </div>
+</article>
+<article class='card'>
+  <div>
+    <span class='badge'>session: 20260519_063451_AD_grok_ru_maxq_headstable</span>
+    <span class='badge'>profile: AD_grok_ru_maxq_headstable</span>
+    <span class='badge'>352x640</span>
+    <span class='badge'>7,04 sec</span>
+  </div>
+  <video controls preload='metadata' src='runs/20260519_063451_AD_grok_ru_maxq_headstable/20260519_063451_AD_grok_ru_maxq_headstable.mp4'></video>
+  <div class='meta'>
+    <div>Updated: 2026-05-19 06:58:15</div>
+    <div>Steps: 4, CFG: 0.9, AudioScale: 0.76, AudioCfgScale: 0.72, Frames: 176, Size: 1,1 MB</div>
+    <div>Model: WanVideo\wan2.1_i2v_480p_14B_fp8_e4m3fn.safetensors</div>
+    <div>InfiniteTalk: WanVideo\InfiniteTalk\Wan2_1-InfiniteTalk-Multi_fp8_e4m3fn_scaled_KJ.safetensors</div>
+    <div>LoRA: WanVideo\Lightx2v\lightx2v_I2V_14B_480p_cfg_step_distill_rank64_bf16.safetensors | VAE: wanvideo\Wan2_1_VAE_bf16.safetensors | Wav2Vec: TencentGameMate/chinese-wav2vec2-base | smooth_transients: True</div>
+    <div class='path'>Video: runs/20260519_063451_AD_grok_ru_maxq_headstable/20260519_063451_AD_grok_ru_maxq_headstable.mp4</div>
+    <div class='path'>Workflow: runs/</div>
+  </div>
+</article>
+<article class='card'>
+  <div>
+    <span class='badge'>session: 20260519_060245_AC_grok_ru_maxq_mouthsofter</span>
+    <span class='badge'>profile: AC_grok_ru_maxq_mouthsofter</span>
+    <span class='badge'>352x640</span>
+    <span class='badge'>9,56 sec</span>
+  </div>
+  <video controls preload='metadata' src='runs/20260519_060245_AC_grok_ru_maxq_mouthsofter/20260519_060245_AC_grok_ru_maxq_mouthsofter.mp4'></video>
+  <div class='meta'>
+    <div>Updated: 2026-05-19 06:33:19</div>
+    <div>Steps: 4, CFG: 0.9, AudioScale: 0.76, AudioCfgScale: 0.72, Frames: 239, Size: 1,4 MB</div>
+    <div>Model: WanVideo\wan2.1_i2v_480p_14B_fp8_e4m3fn.safetensors</div>
+    <div>InfiniteTalk: WanVideo\InfiniteTalk\Wan2_1-InfiniteTalk-Multi_fp8_e4m3fn_scaled_KJ.safetensors</div>
+    <div>LoRA: WanVideo\Lightx2v\lightx2v_I2V_14B_480p_cfg_step_distill_rank64_bf16.safetensors | VAE: wanvideo\Wan2_1_VAE_bf16.safetensors | Wav2Vec: TencentGameMate/chinese-wav2vec2-base | smooth_transients: True</div>
+    <div class='path'>Video: runs/20260519_060245_AC_grok_ru_maxq_mouthsofter/20260519_060245_AC_grok_ru_maxq_mouthsofter.mp4</div>
+    <div class='path'>Workflow: runs/</div>
+  </div>
+</article>
+    </section>
+
+    <hr class='divider'/>
+
+    <h2 class='section-title'>РСЃС‚РѕСЂРёСЏ Рё Р°СЂС…РёРІ</h2>
+    <section class='grid'>
+      <article class='card'>
+  <div>
+    <span class='badge'>session: 20260519_085746_AH_grok_ru_long_stable_motion2_cmp</span>
+    <span class='badge'>profile: AH_grok_ru_long_stable_motion2_cmp</span>
+    <span class='badge'>352x640</span>
+    <span class='badge'>9,56 sec</span>
+  </div>
+  <video controls preload='metadata' src='runs/20260519_085746_AH_grok_ru_long_stable_motion2_cmp/20260519_085746_AH_grok_ru_long_stable_motion2_cmp.mp4'></video>
+  <div class='meta'>
+    <div>Updated: 2026-05-19 09:28:34</div>
+    <div>Steps: 4, CFG: 0.9, AudioScale: 0.74, AudioCfgScale: 0.7, Frames: 239, Size: 1,4 MB</div>
+    <div>Model: WanVideo\wan2.1_i2v_480p_14B_fp8_e4m3fn.safetensors</div>
+    <div>InfiniteTalk: WanVideo\InfiniteTalk\Wan2_1-InfiniteTalk-Multi_fp8_e4m3fn_scaled_KJ.safetensors</div>
+    <div>LoRA: WanVideo\Lightx2v\lightx2v_I2V_14B_480p_cfg_step_distill_rank64_bf16.safetensors | VAE: wanvideo\Wan2_1_VAE_bf16.safetensors | Wav2Vec: TencentGameMate/chinese-wav2vec2-base | smooth_transients: True</div>
+    <div class='path'>Video: runs/20260519_085746_AH_grok_ru_long_stable_motion2_cmp/20260519_085746_AH_grok_ru_long_stable_motion2_cmp.mp4</div>
+    <div class='path'>Workflow: runs/</div>
+  </div>
+</article>
+<article class='card'>
+  <div>
+    <span class='badge'>session: 20260519_082551_AG_grok_ru_long_stable_motion3</span>
+    <span class='badge'>profile: AG_grok_ru_long_stable_motion3</span>
+    <span class='badge'>352x640</span>
+    <span class='badge'>9,48 sec</span>
+  </div>
+  <video controls preload='metadata' src='runs/20260519_082551_AG_grok_ru_long_stable_motion3/20260519_082551_AG_grok_ru_long_stable_motion3.mp4'></video>
+  <div class='meta'>
+    <div>Updated: 2026-05-19 08:56:25</div>
+    <div>Steps: 4, CFG: 0.9, AudioScale: 0.74, AudioCfgScale: 0.7, Frames: 237, Size: 1,6 MB</div>
+    <div>Model: WanVideo\wan2.1_i2v_480p_14B_fp8_e4m3fn.safetensors</div>
+    <div>InfiniteTalk: WanVideo\InfiniteTalk\Wan2_1-InfiniteTalk-Multi_fp8_e4m3fn_scaled_KJ.safetensors</div>
+    <div>LoRA: WanVideo\Lightx2v\lightx2v_I2V_14B_480p_cfg_step_distill_rank64_bf16.safetensors | VAE: wanvideo\Wan2_1_VAE_bf16.safetensors | Wav2Vec: TencentGameMate/chinese-wav2vec2-base | smooth_transients: True</div>
+    <div class='path'>Video: runs/20260519_082551_AG_grok_ru_long_stable_motion3/20260519_082551_AG_grok_ru_long_stable_motion3.mp4</div>
+    <div class='path'>Workflow: runs/</div>
+  </div>
+</article>
+<article class='card'>
+  <div>
+    <span class='badge'>session: 20260519_075325_AF_grok_ru_long_stable_soft</span>
+    <span class='badge'>profile: AF_grok_ru_long_stable_soft</span>
+    <span class='badge'>352x640</span>
+    <span class='badge'>9,56 sec</span>
+  </div>
+  <video controls preload='metadata' src='runs/20260519_075325_AF_grok_ru_long_stable_soft/20260519_075325_AF_grok_ru_long_stable_soft.mp4'></video>
+  <div class='meta'>
+    <div>Updated: 2026-05-19 08:24:13</div>
+    <div>Steps: 4, CFG: 0.9, AudioScale: 0.74, AudioCfgScale: 0.7, Frames: 239, Size: 1,5 MB</div>
+    <div>Model: WanVideo\wan2.1_i2v_480p_14B_fp8_e4m3fn.safetensors</div>
+    <div>InfiniteTalk: WanVideo\InfiniteTalk\Wan2_1-InfiniteTalk-Multi_fp8_e4m3fn_scaled_KJ.safetensors</div>
+    <div>LoRA: WanVideo\Lightx2v\lightx2v_I2V_14B_480p_cfg_step_distill_rank64_bf16.safetensors | VAE: wanvideo\Wan2_1_VAE_bf16.safetensors | Wav2Vec: TencentGameMate/chinese-wav2vec2-base | smooth_transients: True</div>
+    <div class='path'>Video: runs/20260519_075325_AF_grok_ru_long_stable_soft/20260519_075325_AF_grok_ru_long_stable_soft.mp4</div>
+    <div class='path'>Workflow: runs/</div>
+  </div>
+</article>
+<article class='card'>
+  <div>
+    <span class='badge'>session: 20260519_072937_AE2_grok_ru_headstable_longclip</span>
+    <span class='badge'>profile: AE2_grok_ru_headstable_longclip</span>
+    <span class='badge'>352x640</span>
+    <span class='badge'>6,72 sec</span>
+  </div>
+  <video controls preload='metadata' src='runs/20260519_072937_AE2_grok_ru_headstable_longclip/20260519_072937_AE2_grok_ru_headstable_longclip.mp4'></video>
+  <div class='meta'>
+    <div>Updated: 2026-05-19 07:51:46</div>
+    <div>Steps: 4, CFG: 0.9, AudioScale: 0.76, AudioCfgScale: 0.72, Frames: 168, Size: 1,0 MB</div>
+    <div>Model: WanVideo\wan2.1_i2v_480p_14B_fp8_e4m3fn.safetensors</div>
+    <div>InfiniteTalk: WanVideo\InfiniteTalk\Wan2_1-InfiniteTalk-Multi_fp8_e4m3fn_scaled_KJ.safetensors</div>
+    <div>LoRA: WanVideo\Lightx2v\lightx2v_I2V_14B_480p_cfg_step_distill_rank64_bf16.safetensors | VAE: wanvideo\Wan2_1_VAE_bf16.safetensors | Wav2Vec: TencentGameMate/chinese-wav2vec2-base | smooth_transients: True</div>
+    <div class='path'>Video: runs/20260519_072937_AE2_grok_ru_headstable_longclip/20260519_072937_AE2_grok_ru_headstable_longclip.mp4</div>
+    <div class='path'>Workflow: runs/</div>
+  </div>
+</article>
+<article class='card'>
+  <div>
+    <span class='badge'>session: 20260519_063451_AD_grok_ru_maxq_headstable</span>
+    <span class='badge'>profile: AD_grok_ru_maxq_headstable</span>
+    <span class='badge'>352x640</span>
+    <span class='badge'>7,04 sec</span>
+  </div>
+  <video controls preload='metadata' src='runs/20260519_063451_AD_grok_ru_maxq_headstable/20260519_063451_AD_grok_ru_maxq_headstable.mp4'></video>
+  <div class='meta'>
+    <div>Updated: 2026-05-19 06:58:15</div>
+    <div>Steps: 4, CFG: 0.9, AudioScale: 0.76, AudioCfgScale: 0.72, Frames: 176, Size: 1,1 MB</div>
+    <div>Model: WanVideo\wan2.1_i2v_480p_14B_fp8_e4m3fn.safetensors</div>
+    <div>InfiniteTalk: WanVideo\InfiniteTalk\Wan2_1-InfiniteTalk-Multi_fp8_e4m3fn_scaled_KJ.safetensors</div>
+    <div>LoRA: WanVideo\Lightx2v\lightx2v_I2V_14B_480p_cfg_step_distill_rank64_bf16.safetensors | VAE: wanvideo\Wan2_1_VAE_bf16.safetensors | Wav2Vec: TencentGameMate/chinese-wav2vec2-base | smooth_transients: True</div>
+    <div class='path'>Video: runs/20260519_063451_AD_grok_ru_maxq_headstable/20260519_063451_AD_grok_ru_maxq_headstable.mp4</div>
+    <div class='path'>Workflow: runs/</div>
+  </div>
+</article>
+<article class='card'>
+  <div>
+    <span class='badge'>session: 20260519_060245_AC_grok_ru_maxq_mouthsofter</span>
+    <span class='badge'>profile: AC_grok_ru_maxq_mouthsofter</span>
+    <span class='badge'>352x640</span>
+    <span class='badge'>9,56 sec</span>
+  </div>
+  <video controls preload='metadata' src='runs/20260519_060245_AC_grok_ru_maxq_mouthsofter/20260519_060245_AC_grok_ru_maxq_mouthsofter.mp4'></video>
+  <div class='meta'>
+    <div>Updated: 2026-05-19 06:33:19</div>
+    <div>Steps: 4, CFG: 0.9, AudioScale: 0.76, AudioCfgScale: 0.72, Frames: 239, Size: 1,4 MB</div>
+    <div>Model: WanVideo\wan2.1_i2v_480p_14B_fp8_e4m3fn.safetensors</div>
+    <div>InfiniteTalk: WanVideo\InfiniteTalk\Wan2_1-InfiniteTalk-Multi_fp8_e4m3fn_scaled_KJ.safetensors</div>
+    <div>LoRA: WanVideo\Lightx2v\lightx2v_I2V_14B_480p_cfg_step_distill_rank64_bf16.safetensors | VAE: wanvideo\Wan2_1_VAE_bf16.safetensors | Wav2Vec: TencentGameMate/chinese-wav2vec2-base | smooth_transients: True</div>
+    <div class='path'>Video: runs/20260519_060245_AC_grok_ru_maxq_mouthsofter/20260519_060245_AC_grok_ru_maxq_mouthsofter.mp4</div>
+    <div class='path'>Workflow: runs/</div>
+  </div>
+</article>
+<article class='card'>
+  <div>
+    <span class='badge'>session: 20260519_053158_AB_grok_ru_maxq_mouthsoft</span>
+    <span class='badge'>profile: AB_grok_ru_maxq_mouthsoft</span>
+    <span class='badge'>352x640</span>
+    <span class='badge'>9,08 sec</span>
+  </div>
+  <video controls preload='metadata' src='runs/20260519_053158_AB_grok_ru_maxq_mouthsoft/20260519_053158_AB_grok_ru_maxq_mouthsoft.mp4'></video>
+  <div class='meta'>
+    <div>Updated: 2026-05-19 06:00:55</div>
+    <div>Steps: 4, CFG: 0.9, AudioScale: 0.82, AudioCfgScale: 0.78, Frames: 227, Size: 1,3 MB</div>
+    <div>Model: WanVideo\wan2.1_i2v_480p_14B_fp8_e4m3fn.safetensors</div>
+    <div>InfiniteTalk: WanVideo\InfiniteTalk\Wan2_1-InfiniteTalk-Multi_fp8_e4m3fn_scaled_KJ.safetensors</div>
+    <div>LoRA: WanVideo\Lightx2v\lightx2v_I2V_14B_480p_cfg_step_distill_rank64_bf16.safetensors | VAE: wanvideo\Wan2_1_VAE_bf16.safetensors | Wav2Vec: TencentGameMate/chinese-wav2vec2-base | smooth_transients: True</div>
+    <div class='path'>Video: runs/20260519_053158_AB_grok_ru_maxq_mouthsoft/20260519_053158_AB_grok_ru_maxq_mouthsoft.mp4</div>
+    <div class='path'>Workflow: runs/</div>
+  </div>
+</article>
+<article class='card'>
+  <div>
+    <span class='badge'>session: 20260519_050019_AA_grok_ru_maxq_fullclip</span>
+    <span class='badge'>profile: AA_grok_ru_maxq_fullclip</span>
+    <span class='badge'>352x640</span>
+    <span class='badge'>8,60 sec</span>
+  </div>
+  <video controls preload='metadata' src='runs/20260519_050019_AA_grok_ru_maxq_fullclip/20260519_050019_AA_grok_ru_maxq_fullclip.mp4'></video>
+  <div class='meta'>
+    <div>Updated: 2026-05-19 05:29:12</div>
+    <div>Steps: 4, CFG: 0.9, AudioScale: 0.9, AudioCfgScale: 0.85, Frames: 215, Size: 1,3 MB</div>
+    <div>Model: WanVideo\wan2.1_i2v_480p_14B_fp8_e4m3fn.safetensors</div>
+    <div>InfiniteTalk: WanVideo\InfiniteTalk\Wan2_1-InfiniteTalk-Multi_fp8_e4m3fn_scaled_KJ.safetensors</div>
+    <div>LoRA: WanVideo\Lightx2v\lightx2v_I2V_14B_480p_cfg_step_distill_rank64_bf16.safetensors | VAE: wanvideo\Wan2_1_VAE_bf16.safetensors | Wav2Vec: TencentGameMate/chinese-wav2vec2-base | smooth_transients: True</div>
+    <div class='path'>Video: runs/20260519_050019_AA_grok_ru_maxq_fullclip/20260519_050019_AA_grok_ru_maxq_fullclip.mp4</div>
+    <div class='path'>Workflow: runs/</div>
+  </div>
+</article>
+<article class='card'>
+  <div>
+    <span class='badge'>session: 20260519_023404_Z_grok_ru_maxq_after_timeoutfix</span>
+    <span class='badge'>profile: Z_grok_ru_maxq_after_timeoutfix</span>
+    <span class='badge'>384x672</span>
+    <span class='badge'>2,44 sec</span>
+  </div>
+  <video controls preload='metadata' src='runs/20260519_023404_Z_grok_ru_maxq_after_timeoutfix/20260519_023404_Z_grok_ru_maxq_after_timeoutfix.mp4'></video>
+  <div class='meta'>
+    <div>Updated: 2026-05-19 04:58:47</div>
+    <div>Steps: 4, CFG: 0.9, AudioScale: 0.9, AudioCfgScale: 0.85, Frames: 61, Size: 0,4 MB</div>
+    <div>Model: WanVideo\wan2.1_i2v_480p_14B_fp8_e4m3fn.safetensors</div>
+    <div>InfiniteTalk: WanVideo\InfiniteTalk\Wan2_1-InfiniteTalk-Multi_fp8_e4m3fn_scaled_KJ.safetensors</div>
+    <div>LoRA: WanVideo\Lightx2v\lightx2v_I2V_14B_480p_cfg_step_distill_rank64_bf16.safetensors | VAE: wanvideo\Wan2_1_VAE_bf16.safetensors | Wav2Vec: TencentGameMate/chinese-wav2vec2-base | smooth_transients: True</div>
+    <div class='path'>Video: runs/20260519_023404_Z_grok_ru_maxq_after_timeoutfix/20260519_023404_Z_grok_ru_maxq_after_timeoutfix.mp4</div>
+    <div class='path'>Workflow: runs/</div>
+  </div>
+</article>
+<article class='card'>
+  <div>
+    <span class='badge'>session: 20260518_231244_W_grok_ru_mouthcontrol_higher</span>
+    <span class='badge'>profile: W_grok_ru_mouthcontrol_higher</span>
+    <span class='badge'>352x640</span>
+    <span class='badge'>8,12 sec</span>
+  </div>
+  <video controls preload='metadata' src='runs/20260518_231244_W_grok_ru_mouthcontrol_higher/20260518_231244_W_grok_ru_mouthcontrol_higher.mp4'></video>
+  <div class='meta'>
+    <div>Updated: 2026-05-18 23:35:58</div>
+    <div>Steps: 3, CFG: 0.9, AudioScale: 0.9, AudioCfgScale: 0.85, Frames: 203, Size: 0,9 MB</div>
+    <div>Model: WanVideo\wan2.1_i2v_480p_14B_fp8_e4m3fn.safetensors</div>
+    <div>InfiniteTalk: WanVideo\InfiniteTalk\Wan2_1-InfiniteTalk-Multi_fp8_e4m3fn_scaled_KJ.safetensors</div>
+    <div>LoRA: WanVideo\Lightx2v\lightx2v_I2V_14B_480p_cfg_step_distill_rank64_bf16.safetensors | VAE: wanvideo\Wan2_1_VAE_bf16.safetensors | Wav2Vec: TencentGameMate/chinese-wav2vec2-base | smooth_transients: True</div>
+    <div class='path'>Video: runs/20260518_231244_W_grok_ru_mouthcontrol_higher/20260518_231244_W_grok_ru_mouthcontrol_higher.mp4</div>
+    <div class='path'>Workflow: runs/</div>
+  </div>
+</article>
+<article class='card'>
+  <div>
+    <span class='badge'>session: 20260518_225016_V_grok_ru_mouthcontrol_midres</span>
+    <span class='badge'>profile: V_grok_ru_mouthcontrol_midres</span>
+    <span class='badge'>320x576</span>
+    <span class='badge'>7,64 sec</span>
+  </div>
+  <video controls preload='metadata' src='runs/20260518_225016_V_grok_ru_mouthcontrol_midres/20260518_225016_V_grok_ru_mouthcontrol_midres.mp4'></video>
+  <div class='meta'>
+    <div>Updated: 2026-05-18 23:12:03</div>
+    <div>Steps: 3, CFG: 0.9, AudioScale: 0.9, AudioCfgScale: 0.85, Frames: 191, Size: 0,7 MB</div>
+    <div>Model: WanVideo\wan2.1_i2v_480p_14B_fp8_e4m3fn.safetensors</div>
+    <div>InfiniteTalk: WanVideo\InfiniteTalk\Wan2_1-InfiniteTalk-Multi_fp8_e4m3fn_scaled_KJ.safetensors</div>
+    <div>LoRA: WanVideo\Lightx2v\lightx2v_I2V_14B_480p_cfg_step_distill_rank64_bf16.safetensors | VAE: wanvideo\Wan2_1_VAE_bf16.safetensors | Wav2Vec: TencentGameMate/chinese-wav2vec2-base | smooth_transients: True</div>
+    <div class='path'>Video: runs/20260518_225016_V_grok_ru_mouthcontrol_midres/20260518_225016_V_grok_ru_mouthcontrol_midres.mp4</div>
+    <div class='path'>Workflow: runs/</div>
+  </div>
+</article>
+<article class='card'>
+  <div>
+    <span class='badge'>session: 20260518_222836_U_grok_ru_mouthcontrol_fast</span>
+    <span class='badge'>profile: U_grok_ru_mouthcontrol_fast</span>
+    <span class='badge'>288x512</span>
+    <span class='badge'>5,12 sec</span>
+  </div>
+  <video controls preload='metadata' src='runs/20260518_222836_U_grok_ru_mouthcontrol_fast/20260518_222836_U_grok_ru_mouthcontrol_fast.mp4'></video>
+  <div class='meta'>
+    <div>Updated: 2026-05-18 22:47:53</div>
+    <div>Steps: 3, CFG: 0.9, AudioScale: 0.9, AudioCfgScale: 0.85, Frames: 128, Size: 0,4 MB</div>
+    <div>Model: WanVideo\wan2.1_i2v_480p_14B_fp8_e4m3fn.safetensors</div>
+    <div>InfiniteTalk: WanVideo\InfiniteTalk\Wan2_1-InfiniteTalk-Multi_fp8_e4m3fn_scaled_KJ.safetensors</div>
+    <div>LoRA: WanVideo\Lightx2v\lightx2v_I2V_14B_480p_cfg_step_distill_rank64_bf16.safetensors | VAE: wanvideo\Wan2_1_VAE_bf16.safetensors | Wav2Vec: TencentGameMate/chinese-wav2vec2-base | smooth_transients: True</div>
+    <div class='path'>Video: runs/20260518_222836_U_grok_ru_mouthcontrol_fast/20260518_222836_U_grok_ru_mouthcontrol_fast.mp4</div>
+    <div class='path'>Workflow: runs/</div>
+  </div>
+</article>
+<article class='card'>
+  <div>
+    <span class='badge'>session: 20260518_201625_S_grok_ru_realism_rerun</span>
+    <span class='badge'>profile: S_grok_ru_realism_rerun</span>
+    <span class='badge'>384x672</span>
+    <span class='badge'>6,60 sec</span>
+  </div>
+  <video controls preload='metadata' src='runs/20260518_201625_S_grok_ru_realism_rerun/20260518_201625_S_grok_ru_realism_rerun.mp4'></video>
+  <div class='meta'>
+    <div>Updated: 2026-05-18 20:44:03</div>
+    <div>Steps: 4, CFG: 0.95, AudioScale: 1.1, AudioCfgScale: 0.95, Frames: 165, Size: 1,1 MB</div>
+    <div>Model: WanVideo\wan2.1_i2v_480p_14B_fp8_e4m3fn.safetensors</div>
+    <div>InfiniteTalk: WanVideo\InfiniteTalk\Wan2_1-InfiniteTalk-Multi_fp8_e4m3fn_scaled_KJ.safetensors</div>
+    <div>LoRA: WanVideo\Lightx2v\lightx2v_I2V_14B_480p_cfg_step_distill_rank64_bf16.safetensors | VAE: wanvideo\Wan2_1_VAE_bf16.safetensors | Wav2Vec: TencentGameMate/chinese-wav2vec2-base | smooth_transients: True</div>
+    <div class='path'>Video: runs/20260518_201625_S_grok_ru_realism_rerun/20260518_201625_S_grok_ru_realism_rerun.mp4</div>
+    <div class='path'>Workflow: runs/</div>
+  </div>
+</article>
+<article class='card'>
+  <div>
+    <span class='badge'>session: 20260518_192158_R_realism_facefine_hq</span>
+    <span class='badge'>profile: R_realism_facefine_hq</span>
+    <span class='badge'>384x672</span>
+    <span class='badge'>6,60 sec</span>
+  </div>
+  <video controls preload='metadata' src='runs/20260518_192158_R_realism_facefine_hq/20260518_192158_R_realism_facefine_hq.mp4'></video>
+  <div class='meta'>
+    <div>Updated: 2026-05-18 19:49:50</div>
+    <div>Steps: 5, CFG: 1, AudioScale: 1.1, AudioCfgScale: 0.95, Frames: 165, Size: 1,0 MB</div>
+    <div>Model: WanVideo\wan2.1_i2v_480p_14B_fp8_e4m3fn.safetensors</div>
+    <div>InfiniteTalk: WanVideo\InfiniteTalk\Wan2_1-InfiniteTalk-Multi_fp8_e4m3fn_scaled_KJ.safetensors</div>
+    <div>LoRA: WanVideo\Lightx2v\lightx2v_I2V_14B_480p_cfg_step_distill_rank64_bf16.safetensors | VAE: wanvideo\Wan2_1_VAE_bf16.safetensors | Wav2Vec: TencentGameMate/chinese-wav2vec2-base | smooth_transients: True</div>
+    <div class='path'>Video: runs/20260518_192158_R_realism_facefine_hq/20260518_192158_R_realism_facefine_hq.mp4</div>
+    <div class='path'>Workflow: runs/</div>
+  </div>
+</article>
+<article class='card'>
+  <div>
+    <span class='badge'>session: 20260518_185014_Q_realism_stable_hqcodec</span>
+    <span class='badge'>profile: Q_realism_stable_hqcodec</span>
+    <span class='badge'>384x672</span>
+    <span class='badge'>6,52 sec</span>
+  </div>
+  <video controls preload='metadata' src='runs/20260518_185014_Q_realism_stable_hqcodec/20260518_185014_Q_realism_stable_hqcodec.mp4'></video>
+  <div class='meta'>
+    <div>Updated: 2026-05-18 19:11:08</div>
+    <div>Steps: 4, CFG: 0.95, AudioScale: 1.15, AudioCfgScale: 1, Frames: 163, Size: 0,9 MB</div>
+    <div>Model: WanVideo\wan2.1_i2v_480p_14B_fp8_e4m3fn.safetensors</div>
+    <div>InfiniteTalk: WanVideo\InfiniteTalk\Wan2_1-InfiniteTalk-Multi_fp8_e4m3fn_scaled_KJ.safetensors</div>
+    <div>LoRA: WanVideo\Lightx2v\lightx2v_I2V_14B_480p_cfg_step_distill_rank64_bf16.safetensors | VAE: wanvideo\Wan2_1_VAE_bf16.safetensors | Wav2Vec: TencentGameMate/chinese-wav2vec2-base | smooth_transients: True</div>
+    <div class='path'>Video: runs/20260518_185014_Q_realism_stable_hqcodec/20260518_185014_Q_realism_stable_hqcodec.mp4</div>
+    <div class='path'>Workflow: runs/</div>
+  </div>
+</article>
+<article class='card'>
+  <div>
+    <span class='badge'>session: 20260518_172622_O_realism_lite_stable_HQ16</span>
+    <span class='badge'>profile: O_realism_lite_stable_HQ16</span>
+    <span class='badge'>384x672</span>
+    <span class='badge'>7,36 sec</span>
+  </div>
+  <video controls preload='metadata' src='runs/20260518_172622_O_realism_lite_stable/20260518_172622_O_realism_lite_stable_HQ.mp4'></video>
+  <div class='meta'>
+    <div>Updated: 2026-05-18 18:19:02</div>
+    <div>Steps: 5, CFG: 1, AudioScale: 1.25, AudioCfgScale: 1.1, Frames: 184, Size: 1,1 MB</div>
+    <div>Model: WanVideo\wan2.1_i2v_480p_14B_fp8_e4m3fn.safetensors</div>
+    <div>InfiniteTalk: WanVideo\InfiniteTalk\Wan2_1-InfiniteTalk-Multi_fp8_e4m3fn_scaled_KJ.safetensors</div>
+    <div>LoRA: WanVideo\Lightx2v\lightx2v_I2V_14B_480p_cfg_step_distill_rank64_bf16.safetensors | VAE: wanvideo\Wan2_1_VAE_bf16.safetensors | Wav2Vec: TencentGameMate/chinese-wav2vec2-base | smooth_transients: True</div>
+    <div class='path'>Video: runs/20260518_172622_O_realism_lite_stable_HQ16/20260518_172622_O_realism_lite_stable_HQ.mp4</div>
+    <div class='path'>Workflow: runs/</div>
+  </div>
+</article>
+<article class='card'>
+  <div>
+    <span class='badge'>session: 20260518_172622_O_realism_lite_stable</span>
+    <span class='badge'>profile: O_realism_lite_stable</span>
+    <span class='badge'>384x672</span>
+    <span class='badge'>7,36 sec</span>
+  </div>
+  <video controls preload='metadata' src='runs/20260518_172622_O_realism_lite_stable/20260518_172622_O_realism_lite_stable.mp4'></video>
+  <div class='meta'>
+    <div>Updated: 2026-05-18 17:58:22</div>
+    <div>Steps: 5, CFG: 1, AudioScale: 1.25, AudioCfgScale: 1.1, Frames: 184, Size: 0,4 MB</div>
+    <div>Model: WanVideo\wan2.1_i2v_480p_14B_fp8_e4m3fn.safetensors</div>
+    <div>InfiniteTalk: WanVideo\InfiniteTalk\Wan2_1-InfiniteTalk-Multi_fp8_e4m3fn_scaled_KJ.safetensors</div>
+    <div>LoRA: WanVideo\Lightx2v\lightx2v_I2V_14B_480p_cfg_step_distill_rank64_bf16.safetensors | VAE: wanvideo\Wan2_1_VAE_bf16.safetensors | Wav2Vec: TencentGameMate/chinese-wav2vec2-base | smooth_transients: True</div>
+    <div class='path'>Video: runs/20260518_172622_O_realism_lite_stable/20260518_172622_O_realism_lite_stable.mp4</div>
+    <div class='path'>Workflow: runs/</div>
+  </div>
+</article>
+<article class='card'>
+  <div>
+    <span class='badge'>session: 20260518_155705_M_voiceonly_hq448_fast</span>
+    <span class='badge'>profile: M_voiceonly_hq448_fast</span>
+    <span class='badge'>448x768</span>
+    <span class='badge'>6,92 sec</span>
+  </div>
+  <video controls preload='metadata' src='runs/20260518_155705_M_voiceonly_hq448_fast/20260518_155705_M_voiceonly_hq448_fast.mp4'></video>
+  <div class='meta'>
+    <div>Updated: 2026-05-18 16:39:38</div>
+    <div>Steps: 5, CFG: 1.15, AudioScale: 2, AudioCfgScale: 1.9, Frames: 173, Size: 0,6 MB</div>
+    <div>Model: </div>
+    <div>InfiniteTalk: </div>
+    <div>LoRA:  | VAE:  | Wav2Vec:  | smooth_transients: </div>
+    <div class='path'>Video: runs/20260518_155705_M_voiceonly_hq448_fast/20260518_155705_M_voiceonly_hq448_fast.mp4</div>
+    <div class='path'>Workflow: runs/</div>
+  </div>
+</article>
+<article class='card'>
+  <div>
+    <span class='badge'>session: 20260518_151812_L_voiceonly_mid384</span>
+    <span class='badge'>profile: L_voiceonly_mid384</span>
+    <span class='badge'>384x672</span>
+    <span class='badge'>6,92 sec</span>
+  </div>
+  <video controls preload='metadata' src='runs/20260518_151812_L_voiceonly_mid384/20260518_151812_L_voiceonly_mid384.mp4'></video>
+  <div class='meta'>
+    <div>Updated: 2026-05-18 15:56:35</div>
+    <div>Steps: 6, CFG: 1.25, AudioScale: 2, AudioCfgScale: 1.9, Frames: 173, Size: 0,5 MB</div>
+    <div>Model: </div>
+    <div>InfiniteTalk: </div>
+    <div>LoRA:  | VAE:  | Wav2Vec:  | smooth_transients: </div>
+    <div class='path'>Video: runs/20260518_151812_L_voiceonly_mid384/20260518_151812_L_voiceonly_mid384.mp4</div>
+    <div class='path'>Workflow: runs/</div>
+  </div>
+</article>
+<article class='card'>
+  <div>
+    <span class='badge'>session: 20260518_074722_J_faceclose_speech_gpu</span>
+    <span class='badge'>profile: J_faceclose_speech_gpu</span>
+    <span class='badge'>0x0</span>
+    <span class='badge'>7,32 sec</span>
+  </div>
+  <video controls preload='metadata' src='runs/20260518_074722_J_faceclose_speech_gpu/20260518_074722_J_faceclose_speech_gpu.mp4'></video>
+  <div class='meta'>
+    <div>Updated: 2026-05-18 08:28:40</div>
+    <div>Steps: 6, CFG: 1.2, AudioScale: 2.3, AudioCfgScale: 2.1, Frames: 183, Size: 0,5 MB</div>
+    <div>Model: </div>
+    <div>InfiniteTalk: </div>
+    <div>LoRA:  | VAE:  | Wav2Vec:  | smooth_transients: </div>
+    <div class='path'>Video: runs/20260518_074722_J_faceclose_speech_gpu/20260518_074722_J_faceclose_speech_gpu.mp4</div>
+    <div class='path'>Workflow: runs/</div>
+  </div>
+</article>
+<article class='card'>
+  <div>
+    <span class='badge'>session: 20260517_005127_I_cpu_final</span>
+    <span class='badge'>profile: I_cpu_final</span>
+    <span class='badge'>0x0</span>
+    <span class='badge'>6,32 sec</span>
+  </div>
+  <video controls preload='metadata' src='runs/20260517_005127_I_cpu_final/20260517_005127_I_cpu_final.mp4'></video>
+  <div class='meta'>
+    <div>Updated: 2026-05-17 01:16:35</div>
+    <div>Steps: 5, CFG: 1.05, AudioScale: 1.7, AudioCfgScale: 1.6, Frames: 158, Size: 0,3 MB</div>
+    <div>Model: </div>
+    <div>InfiniteTalk: </div>
+    <div>LoRA:  | VAE:  | Wav2Vec:  | smooth_transients: </div>
+    <div class='path'>Video: runs/20260517_005127_I_cpu_final/20260517_005127_I_cpu_final.mp4</div>
+    <div class='path'>Workflow: runs/</div>
+  </div>
+</article>
+<article class='card'>
+  <div>
+    <span class='badge'>session: 20260517_002431_H_gpu_balanced2</span>
+    <span class='badge'>profile: H_gpu_balanced2</span>
+    <span class='badge'>0x0</span>
+    <span class='badge'>6,32 sec</span>
+  </div>
+  <video controls preload='metadata' src='runs/20260517_002431_H_gpu_balanced2/20260517_002431_H_gpu_balanced2.mp4'></video>
+  <div class='meta'>
+    <div>Updated: 2026-05-17 00:51:26</div>
+    <div>Steps: 5, CFG: 1.05, AudioScale: 1.75, AudioCfgScale: 1.65, Frames: 158, Size: 0,3 MB</div>
+    <div>Model: </div>
+    <div>InfiniteTalk: </div>
+    <div>LoRA:  | VAE:  | Wav2Vec:  | smooth_transients: </div>
+    <div class='path'>Video: runs/20260517_002431_H_gpu_balanced2/20260517_002431_H_gpu_balanced2.mp4</div>
+    <div class='path'>Workflow: runs/</div>
+  </div>
+</article>
+<article class='card'>
+  <div>
+    <span class='badge'>session: 20260516_235556_G_gpu_stronger</span>
+    <span class='badge'>profile: G_gpu_stronger</span>
+    <span class='badge'>0x0</span>
+    <span class='badge'>6,12 sec</span>
+  </div>
+  <video controls preload='metadata' src='runs/20260516_235556_G_gpu_stronger/20260516_235556_G_gpu_stronger.mp4'></video>
+  <div class='meta'>
+    <div>Updated: 2026-05-17 00:24:30</div>
+    <div>Steps: 6, CFG: 1.25, AudioScale: 2.3, AudioCfgScale: 2.1, Frames: 153, Size: 0,4 MB</div>
+    <div>Model: </div>
+    <div>InfiniteTalk: </div>
+    <div>LoRA:  | VAE:  | Wav2Vec:  | smooth_transients: </div>
+    <div class='path'>Video: runs/20260516_235556_G_gpu_stronger/20260516_235556_G_gpu_stronger.mp4</div>
+    <div class='path'>Workflow: runs/</div>
+  </div>
+</article>
+<article class='card'>
+  <div>
+    <span class='badge'>session: 20260516_232903_F_cpu_soft</span>
+    <span class='badge'>profile: F_cpu_soft</span>
+    <span class='badge'>0x0</span>
+    <span class='badge'>6,32 sec</span>
+  </div>
+  <video controls preload='metadata' src='runs/20260516_232903_F_cpu_soft/20260516_232903_F_cpu_soft.mp4'></video>
+  <div class='meta'>
+    <div>Updated: 2026-05-16 23:55:55</div>
+    <div>Steps: 4, CFG: 0.95, AudioScale: 1.5, AudioCfgScale: 1.4, Frames: 158, Size: 0,3 MB</div>
+    <div>Model: </div>
+    <div>InfiniteTalk: </div>
+    <div>LoRA:  | VAE:  | Wav2Vec:  | smooth_transients: </div>
+    <div class='path'>Video: runs/20260516_232903_F_cpu_soft/20260516_232903_F_cpu_soft.mp4</div>
+    <div class='path'>Workflow: runs/</div>
+  </div>
+</article>
+<article class='card'>
+  <div>
+    <span class='badge'>session: 20260516_230109_E_gpu_motion</span>
+    <span class='badge'>profile: E_gpu_motion</span>
+    <span class='badge'>0x0</span>
+    <span class='badge'>6,60 sec</span>
+  </div>
+  <video controls preload='metadata' src='runs/20260516_230109_E_gpu_motion/20260516_230109_E_gpu_motion.mp4'></video>
+  <div class='meta'>
+    <div>Updated: 2026-05-16 23:29:02</div>
+    <div>Steps: 5, CFG: 1.1, AudioScale: 1.8, AudioCfgScale: 1.7, Frames: 165, Size: 0,3 MB</div>
+    <div>Model: </div>
+    <div>InfiniteTalk: </div>
+    <div>LoRA:  | VAE:  | Wav2Vec:  | smooth_transients: </div>
+    <div class='path'>Video: runs/20260516_230109_E_gpu_motion/20260516_230109_E_gpu_motion.mp4</div>
+    <div class='path'>Workflow: runs/</div>
+  </div>
+</article>
+<article class='card'>
+  <div>
+    <span class='badge'>session: 20260516_224126_D_cpu_stable</span>
+    <span class='badge'>profile: D_cpu_stable</span>
+    <span class='badge'>0x0</span>
+    <span class='badge'>6,52 sec</span>
+  </div>
+  <video controls preload='metadata' src='runs/20260516_224126_D_cpu_stable/20260516_224126_D_cpu_stable.mp4'></video>
+  <div class='meta'>
+    <div>Updated: 2026-05-16 23:01:08</div>
+    <div>Steps: 4, CFG: 1, AudioScale: 1.6, AudioCfgScale: 1.5, Frames: 163, Size: 0,3 MB</div>
+    <div>Model: </div>
+    <div>InfiniteTalk: </div>
+    <div>LoRA:  | VAE:  | Wav2Vec:  | smooth_transients: </div>
+    <div class='path'>Video: runs/20260516_224126_D_cpu_stable/20260516_224126_D_cpu_stable.mp4</div>
+    <div class='path'>Workflow: runs/</div>
+  </div>
+</article>
+<article class='card'>
+  <div>
+    <span class='badge'>session: 20260516_220043_C_gpu_crisp</span>
+    <span class='badge'>profile: C_gpu_crisp</span>
+    <span class='badge'>0x0</span>
+    <span class='badge'>6,44 sec</span>
+  </div>
+  <video controls preload='metadata' src='runs/20260516_220043_C_gpu_crisp/20260516_220043_C_gpu_crisp.mp4'></video>
+  <div class='meta'>
+    <div>Updated: 2026-05-16 22:41:24</div>
+    <div>Steps: 6, CFG: 1.2, AudioScale: 1.9, AudioCfgScale: 1.8, Frames: 161, Size: 0,3 MB</div>
+    <div>Model: </div>
+    <div>InfiniteTalk: </div>
+    <div>LoRA:  | VAE:  | Wav2Vec:  | smooth_transients: </div>
+    <div class='path'>Video: runs/20260516_220043_C_gpu_crisp/20260516_220043_C_gpu_crisp.mp4</div>
+    <div class='path'>Workflow: runs/</div>
+  </div>
+</article>
+<article class='card'>
+  <div>
+    <span class='badge'>session: 20260516_180610_B_balanced_control</span>
+    <span class='badge'>profile: B_balanced_control</span>
+    <span class='badge'>0x0</span>
+    <span class='badge'>6,52 sec</span>
+  </div>
+  <video controls preload='metadata' src='runs/20260516_180610_B_balanced_control/20260516_180610_B_balanced_control.mp4'></video>
+  <div class='meta'>
+    <div>Updated: 2026-05-16 18:24:07</div>
+    <div>Steps: 4, CFG: 1, AudioScale: 1.7, AudioCfgScale: 1.6, Frames: 163, Size: 0,3 MB</div>
+    <div>Model: </div>
+    <div>InfiniteTalk: </div>
+    <div>LoRA:  | VAE:  | Wav2Vec:  | smooth_transients: </div>
+    <div class='path'>Video: runs/20260516_180610_B_balanced_control/20260516_180610_B_balanced_control.mp4</div>
+    <div class='path'>Workflow: runs/</div>
+  </div>
+</article>
+<article class='card'>
+  <div>
+    <span class='badge'>session: 20260516_173326_A_gpu_strong_lips</span>
+    <span class='badge'>profile: A_gpu_strong_lips</span>
+    <span class='badge'>0x0</span>
+    <span class='badge'>6,12 sec</span>
+  </div>
+  <video controls preload='metadata' src='runs/20260516_173326_A_gpu_strong_lips/20260516_173326_A_gpu_strong_lips.mp4'></video>
+  <div class='meta'>
+    <div>Updated: 2026-05-16 18:05:52</div>
+    <div>Steps: 5, CFG: 1.1, AudioScale: 2.2, AudioCfgScale: 2, Frames: 153, Size: 0,4 MB</div>
+    <div>Model: </div>
+    <div>InfiniteTalk: </div>
+    <div>LoRA:  | VAE:  | Wav2Vec:  | smooth_transients: </div>
+    <div class='path'>Video: runs/20260516_173326_A_gpu_strong_lips/20260516_173326_A_gpu_strong_lips.mp4</div>
+    <div class='path'>Workflow: runs/</div>
+  </div>
+</article>
+<article class='card'>
+  <div>
+    <span class='badge'>session: 20260516_170220_A_gpu_strong_lips</span>
+    <span class='badge'>profile: A_gpu_strong_lips</span>
+    <span class='badge'>0x0</span>
+    <span class='badge'>6,52 sec</span>
+  </div>
+  <video controls preload='metadata' src='runs/20260516_170220_A_gpu_strong_lips/20260516_170220_A_gpu_strong_lips.mp4'></video>
+  <div class='meta'>
+    <div>Updated: 2026-05-16 17:08:13</div>
+    <div>Steps: 5, CFG: 1.1, AudioScale: 2.2, AudioCfgScale: 2, Frames: 163, Size: 0,3 MB</div>
+    <div>Model: </div>
+    <div>InfiniteTalk: </div>
+    <div>LoRA:  | VAE:  | Wav2Vec:  | smooth_transients: </div>
+    <div class='path'>Video: runs/20260516_170220_A_gpu_strong_lips/20260516_170220_A_gpu_strong_lips.mp4</div>
+    <div class='path'>Workflow: runs/</div>
+  </div>
+</article>
+    </section>
+  </div>
+</body>
+</html>
+
+
